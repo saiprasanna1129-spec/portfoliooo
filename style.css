@@ -1,0 +1,70 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f5f7fa;
+  color: #333;
+}
+
+header {
+  background: linear-gradient(135deg, #0077ff, #00bfff);
+  color: white;
+  text-align: center;
+  padding: 50px 20px;
+}
+
+header h1 {
+  font-size: 40px;
+}
+
+header p {
+  margin-top: 10px;
+  font-size: 18px;
+}
+
+section {
+  width: 80%;
+  margin: 20px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+  color: #0077ff;
+  margin-bottom: 15px;
+}
+
+.card {
+  background: #eef6ff;
+  padding: 15px;
+  border-left: 5px solid #0077ff;
+  margin-top: 10px;
+  border-radius: 5px;
+}
+
+.skills span {
+  display: inline-block;
+  background: #0077ff;
+  color: white;
+  padding: 8px 15px;
+  margin: 5px;
+  border-radius: 20px;
+}
+
+ul {
+  padding-left: 20px;
+}
+
+footer {
+  background: #0077ff;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 20px;
+}
